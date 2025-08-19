@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+    justify-content: space-around;
+    width:70%;
+    height:100;
+    border:5px solid black;
+    margin:10px;
+    padding:10px;
+}
+.enter{
+    border-right:2px solid black;
+}
+.main{
+    padding: 10px;
+    background-color: lightblue;
+}
+.head{
+    background-color: silver;
+}
